@@ -1,0 +1,226 @@
+restaurant_name,source,review_id,author_name,rating,review_date,review_text,sentiment_score,mentioned_topics,food_quality_score,service_quality_score,ambiance_score,value_score,mentions_noise,mentions_parking,mentions_wait_time,mentions_wifi,mentions_date_night,mentions_family_friendly,mentions_work_friendly
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2xNdFJrcHFNR2Q1VURGdUxVeDFSVTF1YTNKWlpGRRAB,Chandler Bridges,5,a week ago,"We stumbled upon this restaurant walking around from our airbnb and let me tell you it was worth the risk! The atmosphere is really cute, the staff was very friendly and the over place was clean. Everything we got to eat and drink was SUPERB! I ordered the loco moco bowl (with homemade hamburger steak) and my friends ordered the Marburger (pictured) and Caesar salad with baked chicken and herb bread crumbs (not pictured). I cannot express how phenomenal this food was! If you are ever in Kyoto and want something off the beaten path please come to Mar Cafe.
+
+They do accept credit cards. And ordering is done through a QR code.",1.0,"service,ambiance,value,food",5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2tWNGFEbHNTWGg0U1RGQmJUUlVSVEJuT0Rnd1RIYxAB,L Fox,5,3 months ago,"After getting in to our hotel in the evening, we were looking for a place to have dinner with our large party. We found this place that happened to be open a little bit later. Definitely amazing food and atmosphere! If you’re in the Kyoto …",1.0,"ambiance,portions,food",5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT210V2RYRTFTaTF0VFhGd2RIUkJOV3B0Y1Zad1lVRRAB,wesley,4,a month ago,Entrance elevator is kind of hidden in the parking garage. It's on the 8th floor. I came during a night they had an event party so seating for dine in was outdoors only which didn't hurt at all because the view of the river from the 8th …,0.5,,4,4,4,4,false,true,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT21NMmMxRk9TWEIzWVhwNVYwZDNXSHBMZFhCZlFYYxAB,野本雄治,3,5 months ago,"マールカフェさんへ伺いました
+
+お店の位置は市内中心部の下京区西橋詰町(五条寺町通り上ル京栄中央ビル 8F)に有ります。 …",0.0,,3,3,3,3,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VMdlEtT0dEMktUUGVREAE,No Bu,5,5 months ago,"Cozy, comfortable and relaxing. Food tastes, smells and looks great. You are allowed to stay as long as the place is open. Workers know a good amount of English although some might need Google translate. Outlets here and there for charging. Books for reading. Great place to lounge and relax for a long period of time.",1.0,"ambiance,portions,food",5,5,5,5,false,false,false,false,false,false,true
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2paMk1GVmFMV3hQYjJoTWJFZHpkRmhXZERBdGFHYxAB,Alex,5,3 months ago,The cafe is located on the 8th floor on top of a dance studio. There is no English sign so initially I couldn't find it. …,1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VNN3MtOHlyMi1LcUx3EAE,蓮錫,5,6 months ago,"たまたま近くまで来て
+看板を見てカフェ利用で立ち寄りました。 …",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2xkRE9IUlNRbGwyTVRWS2F6QmtSSFpGYkZsYWJrRRAB,Kate Cusmano,5,a week ago,We went with our 2 kids (8&9yrs). Really great service. English menu. Food was delicious. Very cosy and cool decor. Highly recommend.,1.0,"service,ambiance,food",5,5,5,5,false,false,false,false,false,true,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT25KNVYzZE9OMmgxTVRsM1UzZE5XRjlMWlhWcUxVRRAB,Yuni,5,a month ago,雰囲気がすごく良くて、京都の景色が綺麗に見えました！インテリアも良くて心地良く過ごせました。飲み物は結構売り切れてて飲めなかったメニューが何個かありましたが、また今度は他のメニューも頼んでみたいですね。,1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT210eU4yMXdabWR2TVc1V2RFMXFkMmRqTkZwUk1uYxAB,千華夜,5,3 months ago,"ディナータイムだと、おつまみみたいなものしかないかと危惧していたけれど、カレーやパスタのような酒がなくても食べやすいメニューがあって安心した。
+しかも物価高でどんどん飲食店の一人前の量が減っていく中、なかなかコスパがいい方だと思う。",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2w5QmVGSnpiMUJ0VG1KV04wUkZaVFU1U1Vkc1IzYxAB,坂田健一,5,a week ago,"友人と3人でランチ☺️☺️
+
+なんと言ってもゆったりした空間が最高にいい👍👍 …",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT21GcE1XVnlMV3hLTkRGU0xXWmhWREJKTTJ3MVVrRRAB,ひのあゆみ,5,5 days ago,京都には珍しく8階で大きなテラスがあり東山の景色と夜景の楽しめるカフェです。料理も美味しく、図書室で1人で長居するもよし、テラスで大人数でパーティするもよし、いろんな場面で使い心地のよいお店です。,1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2twR2FqRlhXa2hUWHpGdFNWQnVYMDFSVm1sblgwRRAB,kei NAGA,5,3 months ago,"ビルの８階にあり眺めが良くて解放感あります！
+パスタランチにしましたがフェットチーネで濃厚なチーズソースと合っていてとても美味しかったです！今度はプレートランチも食べたいです。また来ます！！",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2kwd2JuSnJUWGhFTmxwTWQzUldiSHBIZUROS2RYYxAB,Nao,4,a month ago,友達とディナーで利用。雰囲気やご飯は美味しかった。ただ、スタッフの対応はちょっと気遣いが足りないイメージ。大学生のアルバイトかな？と思うから仕方ないのかなって。,0.5,,4,4,4,4,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2pONU1VRk1kbU01WkRWVFlWUnhia0pEYzJ0S0xXYxAB,あつこ,5,2 months ago,"料理は見た目、味ともに美味しかったです。
+
+テーブルや小部屋には様々なジャンルの本があり、空間も広く、ゆっくりできる場所だと感じました。 …",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT25ZdE4zbFlSVEkxWjNKTGVGUm1kMjlQTjBJM05WRRAB,T H (T884),5,4 months ago,"Had a dinner plate with a non-alcoholic drink on the rooftop balcony. It was a hot day, but with the evening breeze, it was a perfect dinning place. The night view over the river is pleasant. …",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSUMzbU92akpBEAE,にゃ,4,a year ago,"お友達の行きたいお店！ということで連れて来てもらいました。
+
+店内は明るく広々としていて、お客様はたくさんおられましたが、全然窮屈に感じませんでした。 …",0.5,,4,4,4,4,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2pSeGEzWTFSa1F0WnpKdVV6ZERjME42Tm1ZM01WRRAB,Daisuke,5,3 months ago,"料理も景色も全部素敵で、京都に来るたびに立ち寄りたくなるカフェ！
+オシャレな図書室もあって、静かに過ごしたいときにもめちゃくちゃアリ！
+一押しはハンバーグプレート！マジでうまい！",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2t4c1gxOTNOWEF5UkRWWVZUSTBSVGxWWW5ScU1VRRAB,Zoltan Hevesy,5,4 months ago,Very nice and informal place with stunning views onto the Kyoto's river and the Higashimaya ward from the 8th / top floor! The food was amazing and the service first class! Will be coming back!,1.0,"service,food",5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnTUNvMmJ1OWl3RRAB,Bloom,4,7 months ago,お料理は、ボリュームがあって美味しかったです。夜の時間帯でもリーズナブルな価格でゆっくりたのしく食べられました！また来させていただきたいです😊 …,0.5,,4,4,4,4,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT25GYVlqUkROSGRMT0hoaVoxTnNURlpFZVdoUlVWRRAB,Richard Newton,5,4 months ago,Lovely atmosphere with music playing. Very friendly staff. Limited English (we had limited Japanese) our fault not theirs. But they were very helpful. The food tasted great and the beers were a much needed refreshment. It was a little …,1.0,"service,ambiance,food",5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2twRVZUbFZWMlpOYUZkWGVVTjZSMGhOWjA5VFRsRRAB,hi de MS,5,4 months ago,"昼下がりのカフェで訪れました。
+鴨川を見ながらゆっくりした時間を過ごす事ができます。ソファーはふかふかで寝てしまいそうでした。いつまでも居たい空間です。",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2pNeFZqSnlhVkpPUmtFMVQyaHhiMjVhYjJOWVVGRRAB,TJ Chor,5,a month ago,"Didn't expect it from a restaurant on the 8th floor rooftop, but the Mars Burger is FIRE! …",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT25aa1NUQkNibnByVVVsSGFVNU1aVjlNV25sQmRXYxAB,杏里,5,2 months ago,パスタおいしかったです。スタッフの方も丁寧で心地よかったです。ご馳走様でした😋 …,1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnTUNZc3BhQnJBRRAB,Shiyan Koh,5,6 months ago,"Adorable cafe on the 8th floor of a nondescript building. Open for lunch and dinner only, great views and a small outdoor area. Indoors is full of charmingly mismatched furniture, books are available on the ledge for browsing. Parfait was surprisingly good.",1.0,portions,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT205MVFWbHdiVk55T1Y5VGRXTk1TRWRFWVhKUE1VRRAB,Emma,5,4 months ago,"Such a friendly place, the food is really tasty and great portion sizes! Great atmosphere, feels very inviting and the outside area is a lovely place to relax. Amazing panoramic views of the city - saw a bird of prey flying around. In general a relaxing place with delicious food!",1.0,"service,ambiance,portions,food",5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnTUNZdHFTY1RREAE,Awu Chen,5,6 months ago,美味しい洋風の和食を楽しみたい方にはぜひおすすめのお店です。料理は一品一品丁寧に作られていて、味のバランスも素晴らしく、見た目も美しいです。何より特別なのは、店内から見える街のパノラマビュー。昼も夜も圧巻の景色を楽しめて、食事の時間がさらに特別なものになります。スタッフのサービスも丁寧で心地よく、店内の雰囲気は上品なのにリラックスできます。思い出に残る食事を楽しみたい方に心からおすすめします！,1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSUR6ejlLSzV3RRAB,honey_arakiハニーアラキ,5,a year ago,"予約せずに、京都のお友達とふらっと来店。とても接客の良い感じのお姉さん。美味しい料理。ビール🍺も、景色も楽しめる良い店でした♪
+
+追加 …",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT210c1pUZEpTVmRsWDFJeFNGWTBiRmxYVXpBM05VRRAB,神前武志,5,2 months ago,"いつも利用しております！
+価格もお手頃で居心地が良くて、カクテルの量も多いのがとても気に入ってます！
+サングリアがおすすめです！",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSUROeXNHdEtBEAE,Yuko M,4,Edited a year ago,"The view is great! The interior is well-designed, and the food is delicious. There are plenty of novels, and you can order all-you-can-drink tea, making it the kind of cafe where you'd want to read from the afternoon until it gets busy in …",0.7,food,5,4,4,4,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSUNfdV9lRlJBEAE,Helimar Briceño,5,10 months ago,"One of the most delicious meals I've ever have in Kyoto, I have visited this cafe about 5 times and every dish I taste is delicious. Very good quality. I wish there were pancakes or waffles, I bet they would prepare them amazingly❣️",1.0,food,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSUQ3NFpyQllBEAE,wranちゃん,5,a year ago,"コロナ前はたまにランチで伺ってましたが、コロナ禍を乗り越え元気にやってらっしゃるのは嬉しい限りです。
+マールバーガーはハンバーガー用のパテではなく普通にハンバーグとして食べるやつがそのまま挟まってると言う感じ。好みの問題でしょうけれど私は大好きです。
+フィッシュアンドチップスのお魚は鮭でした。これはこれで旨いです。 …",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSURfNmJ5VHh3RRAB,ぬこ,5,9 months ago,土曜の16時頃に1人で来店。夕方なので客は6割ほどでした。接客はとてもよく、西陽が差せばすぐにカーテンを閉めてくれ鴨川を見たいのでソファ席に移りたいと言うと快くokしてくれました。料理はロコモコ丼とホタテとレモンのアヒージョを注文。アヒージョが特に美味しく、ホタテもマッシュルームも思ったより大ぶりでしっかり身があり具沢山です。ロケーションもいいし価格は妥当かと。内装はすっきりとしたアンティーク調で店内bgmは大きすぎず小さすぎの丁度いい音量の落ち着いた洋楽で邪魔にならず雰囲気もいい。スタッフの私語は多いですが接客は前述の通りなのでむしろカジュアルな雰囲気に合ってていいかな。また来ます。,1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnTUN3ODlmYm9BRRAB,N Y,5,8 months ago,"以前来た時はお茶だけだったので、今日はランチに来ました。ハンバーグもパスタも美味しかったです♪
+食後はゆっくりコーヒーをいただきました。ソファー席は予約でいっぱいだったので、また次の機会に利用したいです。",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnTUNnenBYOENBEAE,K H,5,9 months ago,"ティー飲み放題1000円を注文しました。30何種類かの紅茶の中から3つ選んで注文する流れでした。マフィン1つ無料サービスはありがたい。店員さんの対応も良くてソファーテーブルに座らせてもらえたので尚更居心地が良かったです。
+お昼の休憩でちょっとの気休めでお茶を飲みにくるにはいい場所です。
+また時間のある時来たいです。",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT25KUWJ6aFdTbEIwVmpWVVFqWlhjVGxEWkdoQk1uYxAB,Hq,5,3 months ago,"Nice little gem of a cafe, tucked away in Kyoto. Beautiful view at the top and excellent food. Would definitely recommend!",1.0,food,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSUNsenViaVBREAE,momoyn Himemu,5,2 years ago,"オシャレで雰囲気が良い。
+インテリアにもこだわっていて、座り心地のいいソファーが最高です。
+少し寒い時期でもテラスがおしゃれでいいなと思いました。 …",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2pnd2JGVm1ZakozV2xBelJGbGxWbU5DT1hCTlEyYxAB,古宇利島,3,3 months ago,"この店が悪いってわけじゃないけど、後ろに座ってた男女がうるさ過ぎて同席してる人との会話がしづらかった▲
+あと、下の階がダンススタジオらしく、重低音が響いててめっちゃ気になった。",0.0,,3,3,3,3,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSURCcWRlS0NnEAE,Mii,5,2 years ago,"お昼時はいつ行っても沢山の人で賑わってます。
+ハンバーグランチはボリュームもあって美味しくて見た目も可愛いです(*´꒳`*)
+特に付け合わせのアボカドのフライが大好きで、ディナーで伺った時も注文しました♡ …",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSURfekp5VzZnRRAB,Simba,5,9 months ago,ずっと保存していたお店、毎回ここに来て新しいことが感じられます。景色は無敵し、雰囲気もいいし、メシと飲み物も美味いし、お世話になります🙇‍♂️ …,1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2pObE5qWlVWM3BrY2xkMlVWTldXSFZSV2pWTlNtYxAB,ちゃなさき,3,3 months ago,"ハンバーグプレートを頂きましたがとても丁寧に作られていた美味しかったでし。
+食後にお願いしていたドリンクが食事と一緒に出たのと、その際〔えっ！〕と戸惑っていたのですがきにもしてもらえなかったのが残念でした。",0.0,,3,3,3,3,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSURIeHR5QTVRRRAB,櫻井ユイ,4,a year ago,"予約して13時半にランチにて訪問
+混んでいましたが待合室もありましたので
+涼しく待たせていただきました。 …",0.5,,4,4,4,4,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT25SMVRXbENOVzVtVWpGd2FtTXhSVVZ3ZWw5U1IzYxAB,たくぽん,5,a week ago,"以前より来店したいと思っており、念願で来ることができました。
+食事もお洒落かつ丁寧に作られた優しい味で、店員の皆さんも親切で安心できました。
+とてもゆっくりとした時間を過ごせ、日々の忙しい時間をリセット出来ました。",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2xBM01YaE9WRGRZTjNwSVJIQjVkRmcxVTIxMlQwRRAB,Barbara Hernandez,5,a month ago,Amazing lunch.  The food is fresh and delicious.  The views are the best in the city.,1.0,food,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT25aUlIyUm5VR1U0VjFGU1dUTkhNakI2T0hwNFZVRRAB,鈴木龍二,3,2 months ago,"前々からレビューが人気なのが気になっていてお伺いしました！
+店内はオシャレかオシャレじゃないかと問われるとオシャレですが割と普通かと思います。
+8階にあるので景色は良いのですが特別素晴らしい景色が見える場所とかではないと思いました。京都市内にあるどっかのマンションの8階と変わりません。 …",0.0,,3,3,3,3,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT25NMmRHVm9jRlZJVTJKcmFIUlNjM2RPU1VJMGMyYxAB,Camille Hawkins,5,a week ago,10/10 if you are looking for an amazing meal with a great atmosphere this is the place. We went in the evening but the view was still stunning. Food was probably some of the best we have had during  our stay here.,1.0,"ambiance,food",5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnTUR3ak5Ia2FBEAE,MIO UEZATO,5,7 months ago,"Aランチを選択！優しい味でとても美味しく
+いただきました。店内も雰囲気が良く、
+ゆっくりと食事ができました。",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnTUNZaVozUElREAE,*りりす*,1,6 months ago,"6年の間こちらのお店を利用していましたが、2年ぶりくらいに1人で伺いました。
+スマホ注文になったのですね。
+知らなかったのですがなにも言われないのでメニューと水くるの待っていました。 …",-1.0,,1,1,1,1,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnTURRcTZHdEJ3EAE,ちゃろ,5,8 months ago,"マールカフェ
+
+8階なので夜景がとにかく綺麗でした( * ॑˘ ॑*  ) ⁾⁾ …",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSUQzcXNlRjJnRRAB,John Lin,5,a year ago,"My son and I were looking for a place to get a quick bite for lunch and found this place near our home. The food was surprisingly good and well presented. Next time, we will definitely like to try other items on the menu!",1.0,food,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnTURRNHNiRllnEAE,The rabbit Justmiffy,5,8 months ago,"Found this cozy spot in Kyoto by chance and decided to stop by. The view from the window is amazing, a peaceful look over the city and the hills. 🌿✨ …",1.0,ambiance,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VNNlBvcTY2OTQ3ZDdRRRAB,Katrina Rhone,5,5 months ago,"Great hidden gem in Kyoto!! Good view overlooking the water, the service was awesome, and the food delicious. Great spot to visit if in the area.",1.0,"service,food",5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnTUR3NnFYTFZBEAE,Elena Marshall,5,7 months ago,ive been to Mar Cafe four times now! im a big fan of the atmosphere and food :) the prices are quite reasonable and the presentation of the food definitely makes it seem like youre getting treated! the view from any seat is nice but …,1.0,"ambiance,portions,value,food",5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSUN6eTdDUnZRRRAB,Hinata M,5,a year ago,"窓際のソファ席を予約しました！景色がよくてソファはフカフカで気持ちいいです🎶
+待っている間も併設された図書館部屋に案内してもらえて、そこもすごく素敵でした！
+ハンバーグプレートを注文しましたがとても美味しくておなかいっぱいになりました✨ご馳走様でした❕ …",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSUQ3MXBHSndnRRAB,ky N,4,a year ago,"友人と食事会の後、お茶をする為ネットでお席を予約して伺いました。
+予約の甲斐あって見晴らしの良い窓際の席が用意されていてゆったりと大きめのソファに座りながらゆっくり旧交を深める事が出来ました。
+お店の方々は若い方ですが物腰も柔らかで説明もとても丁寧に感じの良いお店です。大窓からは京都の繁華街の景色が一望でき良い眺めでした。 …",0.5,,4,4,4,4,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSURuamRLbHVRRRAB,サニーユニ,4,a year ago,"晩ごはんの後の、お散歩中に訪問。
+「夜パフェ食べたい」という友人と。
+私は散歩してもお腹いっぱいで。 …",0.5,,4,4,4,4,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSUNYdnQyUTFBRRAB,Luna,4,a year ago,"平日ランチ利用。
+窓が多くて明るい店内で、そこそこ人が入っているが、ゆったりと席が配置されており寛げる雰囲気。
+BGMも適度に心地よいボリューム。 …",0.5,,4,4,4,4,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSUNIdE1xT0dBEAE,笑笑,4,a year ago,"友人や恋人との食事によく利用させていただいてます！
+
+料理の種類も比較的多く、楽しめると思います！ …",0.5,,4,4,4,4,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSURIck9DYXVRRRAB,ARROWS,5,a year ago,"夕方に行きましたが雰囲気がめちゃくちゃオシャレで
+で
+店員さんの対応も良く、料理も大変美味しいいただきました。
+次は夜に行きたいと、思いました。次回の楽しみにしておきたいと思ってます。",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnTURBMmEtTVZnEAE,Sohyang Youn,5,9 months ago,"ビルの8階にあって、ソファの座席からのビューが最高によかった☺️
+ご飯も美味しいし店内も落ち着いた雰囲気でゆっくり喋れるし
+めちゃくちゃおすすめです！
+また来たい！",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2tacmFIRmFORGN0YVdJNVEzZFNVRkJGTkd0T1RXYxAB,まるぱんだ,5,4 months ago,"すごくおしゃれな場所でした！
+ハンバーグプレートランチを頼みましたが、ボリューム満点で本当に美味しかったです✨",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSUNka3RIWjd3RRAB,Saya Yamashita,5,a year ago,プレートも大きく大変美味しく、とても満足感がありました。雰囲気は北欧風で、白基調の落ち着いた空間で、十分に広く、くつろぐことが出来ました。また利用したいです。,1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSUNIOWEzYmRREAE,北上冴子,5,a year ago,"マールバーガーとサングリア、デザートにアイスを注文しました。
+料理はボリューミーで、サングリアに飾ってあるフルーツは5cmほどもあります。マールバーガーのお肉はふわとろでトマトはシャクシャクしてて美味しかったです。
+デザートのアイスはGoogleの口コミをするとサービスでついてきます。マールバーガー提供に10分ほどかかるので、待っている間にアイスを頂きました。 …",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSURoeVAyX1JBEAE,Kimiyo Kawa,4,2 years ago,"久々に行きましたが夕方17時で満席、
+相変わらずの人気店でした。
+場所がビルの8階で分かりづらいのですが眺めが良く、 …",0.5,,4,4,4,4,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSURScHJhTzZRRRAB,rc1629,5,2 years ago,"平日のランチタイムに行きました。もうあっという間にお客様いっぱい！雰囲気もとってもいいです、見晴らしもいいですし。
+限定のマールバーガー頂きました🍔美味しかったです！アボガドがいい仕事してる！
+日替わりのスイーツもおすすめですよ。今度は夜に来たいな。 …",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2paM1NqaGhWbFIwUldsVlZXZ3Rha1J3U0ZWalowRRAB,あい,5,a month ago,"店内はインテリアにこだわっているようで、窓が多いので景観もよく、とても雰囲気がいいです！
+デートでもお友達同士でも居心地がいいと思います！
+お料理もすごく美味しかったです(*´ч`*)",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSUN6OXEyY3lBRRAB,星野源,5,a year ago,"お散歩がてらこちらのお店に訪問
+京都っぽいと言われるとどうなんやろ、とりあえず景色最高気持ちよかったー …",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSUNEd09uTmVnEAE,かなで,5,a year ago,"何度か利用しておりますが、どのお料理も美味しいです。
+店員さんの態度も優しくて居心地が良いです。
+アメリカンコーヒーを無理言って用意してしていただきました。とてもおいしかったです。",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2twdVRuUjFMV0l3Tmt0TmREaHBZamMwT0ZGeGVsRRAB,福井さわこ,5,2 months ago,冷房が直当たりで寒いと伝えると、風向きを調節するだけでなく、ブランケットまで持ってきて下さり、とても紳士的な対応をしてくださいました。ハンバーグのプレートもメイン以外に沢山の副菜がついていて、どれもとても美味しかったです。,1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSUNicHVyYlNBEAE,まる,5,Edited a year ago,"酔い覚ましに、立ち寄った素敵なカフェ✨
+店内リラックス出来るソファ席を貴重としたお店で久しぶりに私はアイスのチャイを戴きました✨ …",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSURoMHJfX2lBRRAB,t-_-tつっつん,4,Edited 2 years ago,"近くに来たので家族とランチで来店
+こんなとこにあるの？って思うビルの8階まで行くと急にオシャレなカフェが。
+予約をせず行ってしまったけど、何時までならと2時間たっぷり席を用意してもらえる。 …",0.5,,4,4,4,4,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSUR4cHRIeTJRRRAB,Nobu Horikiri,4,2 years ago,"ビルの8階なので鴨川が見下ろせて眺めが良く、テラス席があります。
+
+エレベーターを降りるとすぐに急な傾斜がありますので足元には充分お気をつけてくださいませ。 …",0.5,,4,4,4,4,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSUR2bl9PVWh3RRAB,ゆみ,5,10 months ago,"今回はハンバーグプレートを食べました。
+デミグラスソースはとても美味しく、ハンバーグは柔らかかったです。
+お店自体の雰囲気は良く広々としており座席もたくさんありました。
+開店前にお店に到着してしまったのですが店内の本棚のスペースで待機ができありがたかったです。",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSURkdDQtRkx3EAE,ねえねえ,5,a year ago,"近くのホテルに宿泊したので、ゆっくり夕食のとれる場所を探してこのマールカフェに来ました。たしか、初めてキャラメルマキアートを飲んで、とっても美味しかったのはここだったような、と思い出しながら、ウキウキとした気分で訪ねました。
+図書室があって雰囲気がとっても良いカフェです。 …",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2s5R1ltVm9SRzFpU2pnd1NtRXhNWGRyU1dRM1ozYxAB,菅野航平,5,2 months ago,"今回ハンバーグのプレートを頼みましたが、非常に上品でどこか懐かしさを感じました。お店の雰囲気もお洒落でよかったです。
+お店のスタッフの皆さんも親切に対応していただきとても良い思い出になりました。テラス席もあるみたいで次回はそっちの席を利用してみたいです。",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSURKX05lMXVRRRAB,Aidan Uy,5,2 years ago,We came for lunch and there was no wait for a party of 5. The cafe had a very relaxed and chill vibe with a great view overlooking Kyoto. …,1.0,"ambiance,wait_time",5,5,5,5,false,false,true,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnTUNJdVBMeEdREAE,中谷るみ子,5,7 months ago,"ランチで利用しました。
+ハンバーグプレートすごくおいしかったです。
+子供連れだったので、ランチの時間でもポテトの単品などが頼めると嬉しいです。",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSUNsNDd6WS1nRRAB,Liz W,5,a year ago,"OMG the food here was delicious!! We had the beef sandwich (can’t remember the name) with corn soup, the Mar burger and the fish and chips. The burger was juicy and delicious. It had fried avocado, lettuce, tomato and yummy sauces. The fish …",1.0,food,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSURwenRDOVJnEAE,Euclid Morgan,4,2 years ago,ハンバーグプレートランチを頂きました。特にバーニャカウダがとても美味しかったです。私事ですがバーニャカウダはあまり好きではないのですがマールカフェのバーニャカウダは食べやすく次から次へ食べたくなる味でした。それ以外もとても美味しくて満足しました。ただそれだけ美味しかったので大好物のキッシュを最後に食べましたが中身がスカスカで少し残念な味でした。あくまで副菜なので大して力を入れてないん感じでメイン料理としてキッシュは出せませんね。メインのハンバーグはにくにくしい感じでとても食べ応えがありました。涼しい季節ならテラス席で食べたいですね。,0.5,,4,4,4,4,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJZVk1N21XMWJQYW1nRRAB,MIKI MOMO,1,5 months ago,"ずっと好きだったお店です。
+日曜日の夜、食事を終えた後、友人が振り出しで決めた支払い方法と異なる形で支払いを済ませました。支払い完了画面をスタッフに見せたところ、okと言われましたが、突然ツインテールのスタッフが「クレジットカードの差し込みをお願いします」と、非常に冷たい態度で言い出しました。 …",-1.0,,1,1,1,1,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSUQ3MzRlek13EAE,と森,5,a year ago,"遅くまで開いているのでディナーや夜カフェと多様に利用させてもらっています。
+今回は日替わりパスタのカルボナーラをいただきました。
+濃厚で大満足の美味しさでした。 …",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2kxaVdFOVpjMGhmUWxoMFZVUmpiRWhaVEhKaVVuYxAB,Pearl Wu,5,4 months ago,Great hamburger set. There is free WiFi also well. The view is good ~~~,1.0,,5,5,5,5,false,false,false,true,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2tkZk0wOWFNak14ZEhwT1FubExiVGhGV1ZKaFRtYxAB,Asagiri Natsu,5,2 months ago,"おいしく楽しかったです♡
+店員さんも可愛く優しいー！",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSUNYazZiR1V3EAE,im harunatsu,5,a year ago,"ランチのハンバーグプレートを注文しました。副菜もモリモリ入っていて大変美味しかったです！
+お店の雰囲気もよく、居心地最高でした♪
+また利用したいです",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSUMzajhIbVJREAE,Karolina Brzozowska,5,a year ago,"Tasty food, amazing views from the 8th floor and friendly service. Laid back restaurant, not too expensive, Japanese-Western fusion. Relatively easy to find the elevator to go to the 8th floor.",1.0,"service,value,food",5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSUQ1X3ZUUGlRRRAB,天野花鹿,5,2 years ago,"ビル8階のおしゃれなカフェ！一度行った時は予約で満席だったので待つのもなと思い諦めたのですが今回は隙間の時間だったからか？空いていてラッキー！席も選べました。
+
+メニューがどれも美味しそうだったのですが悩んだ挙句にハンバーグプレートにしました。 …",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnTURvdGVLNWlnRRAB,m n (ma),5,6 months ago,"子連れでも来やすく、スタッフの方もとても優しく、ご飯もどれも美味しいです！
+ビアガーデンにも行きましたが、テラスでのビールも格別でした！",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2swMFdsZGZXRGN6TFZabk9IWlljMk5aWVRkcU9YYxAB,Maria Angel Tascon Agelvis,5,3 weeks ago,"Excellent food, good service and good views.",1.0,"service,food",5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSUNmbDhHWlpBEAE,Nir Sommer,5,10 months ago,"Fancy cafe at the top (8th) floor of the building with large windows looking out at the river and surrounding streets.
+There's a large but old looking elevator. …",1.0,portions,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnTURvX1llZlV3EAE,Konrad,1,6 months ago,"If you want to eat something for the view, go up, take a picture and don't eat anything 😂. If you want to eat something, be prepared for: - it's not clean there, - the waiting time is 40 minutes, - in the case of a hamburger, a lot of rice and little meat as you can see in the picture, - you can get burned and no one will warn you …",-1.0,wait_time,1,1,1,1,false,false,true,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2taMGNXUllaRmRQYmt4SFZuWnlRakZEU3pSZlRsRRAB,松田華奈,5,2 months ago,雰囲気もよくてごはんも美味しかった！,1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSUNCOE5QN3VRRRAB,NABETA,5,2 years ago,"季節のケーキとアップルティーを頂きました。
+程よい甘さで美味しかったです。
+店員さんの接客も丁寧でゆっくり過ごせました。
+寒い時期なので室内席を利用しましたが、暖かい日ならテラス席も景色が良さそうです。",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnTURBeXB1SW5RRRAB,Sebastian Ikeda,5,9 months ago,"Beautiful view of the Kamo river on the 8th floor, with confortable seating! Also can view of some atteactions like a faraway castle and a large Buddha statue. Service was fast and clean, and the staff were very friendly and helpful. …",1.0,"service,portions",5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnTUR3MUp2UG13RRAB,Kyra Tymchuk,5,7 months ago,Cute little cafe. The kind staff know a good amount of English. Cute vibe. All the chairs are different and the whole place looks very nice. Good variety of food too.,1.0,"service,ambiance,portions,food",5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnTURBbXBHZmVBEAE,中野巧,5,9 months ago,"美味しい食事やコーヒーと素敵なサービスでした。
+最後退店しようとしたら裏から店員さんが走ってエレベーターのボタンを押してくださいました。
+雰囲気もいいので誰といってもいい時間を過ごせると思います。",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2xkck1USmFVbVI1WnpaRk9FbzBOR0pvY0Y5alRsRRAB,紗矢香,5,a month ago,雰囲気もよく、とても美味しかったです！,1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSURodGZXXzJBRRAB,林美佳,5,2 years ago,ビルの8階にあってテラスからは清水寺が望めます✨✨たまたま空きがあって入れましたが、ランチタイムは予約した方がいいと思います。店内もオシャレで見た目も素敵なランチをいただきました♪待合室も更にオシャレでした💕 …,1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSUNIclBLd2VREAE,ナチュラリスト,5,a year ago,"窓ぎわのソファから伏見桃山城や東山の峰などの壮大な景色が見れます。ハンバーグのプレートランチをいただきましたが、ソースや野菜、スープなど丁寧に作られていて、京都の伝統的なものが受け継がれているように思いました。
+スタッフの方もとても感じ良く対応されて感心しました。エアコンが故障していたとのことでしたが、ほとんど感じませんでしたし、とても快適に過ごせました。 …",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSUN0N1pDWHBRRRAB,Zeppelin 726,4,a year ago,"大学生です。初めてのレビューなので拙い文章で申し訳ありません。
+
+1/30に友人とライブで京都に来た際に訪れました。 …",0.5,,4,4,4,4,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSUREbWM2eEJnEAE,にしやまひろし,4,a year ago,若者に人気のカフェ女性単独でも気負いしないしないカジュアルな内装。雑居ビルの中にあるので初めて来た印象は怪しそうですが、店内は満席で活気があり不安は解消されます。食事は済ませて来たので紅茶のフリープランにしましたが役30種類の時間無制限(混み具合で制限あり'で1000円はかなりお値打ち。ロコモコ丼も美味しそうなので次回チャレンジ😃鴨川、五条大橋を一望できるロケーションは観光客なら嬉しい限り。おっさん一人はアウェイ感満載ですが、リーズナブル、スタッフが気さくで美人揃い、ロケーション抜群なここはまた息抜きに来たいと思いました。いつも混んでるっぽいので、正直あまり人には教えたくない隠れ家カフェです。 …,0.5,,4,4,4,4,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnTURRMU1iVlNREAE,Michiho Miyashita,4,8 months ago,"見晴らしも良くて、席も多く、Wi-Fiもあってよかったです！
+パスタランチも女性ならお腹が満たされる量です！",0.5,,4,4,4,4,false,false,false,true,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSUNLNzUzNTJ3RRAB,アイズ今枝,4,Edited 4 years ago,"古びたビルの屋上階8階にありました。オシャレにアレンジされた空気感のある場所になっていて居心地良いです。ハンバーグプレート¥1430バーニャカウダーも付いていて美味しく頂きました。
+2回目カレープレート¥1050も美味しく頂きました。屋外テラス利用、日差しが眩しかったですがで気持ち良かったです。",0.5,,4,4,4,4,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2tGSWQwNURXVzlCWms5RlREZEZjVEYwYkZwVlRXYxAB,腹ペコザウルス,4,4 months ago,"ビルの8階でソファの座席からのビューが最高
+店内も落ち着いた雰囲気でゆっくり喋れる",0.5,,4,4,4,4,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSURYdHVuWjR3RRAB,R,5,a year ago,"ソファ席も多くて雰囲気もよいカフェです。
+価格も高過ぎず、ご飯も栄養バランスもよく美味しいので、また来たいと思います。",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,Ci9DQUlRQUNvZENodHljRjlvT2poVFprOUNUVXM0TTBjdFZGWm9SazlKZFRCME1WRRAB,萩原一成,1,3 months ago,値段相応の店。サラダなどついてランチ1250円〜なのは良いが、店に入って「いらっしゃいませ」の一言も無し。配膳の際は「お待たせしました」「ごゆっくりどうぞ」といった言葉も無く無言で置く。これならサイゼリヤの方が余程接客態度が良いです。パスタは美味しかったですが、接客が論外。自分が行った店で過去最低レベルです。あとそもそも店が分かりにくい。ビニールカーテンが入り口の店とか初めて見ました。 …,-1.0,,1,1,1,1,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSUR0dzgySy13RRAB,あ行な行,5,a year ago,"夜カフェを探していたところ、こちらのお店に出会い立ち寄らせていただきました。
+ロコモコ丼とホットチャイ、日替わりデザート(ブランデーバターケーキ)を注文しましたが、見栄えも良くどれも美味で大満足でした！店内の雰囲気も良く、スタッフの方々も気さくに話しかけて下さって、とても幸せな気持ちで帰路に着くことができました。また近くに寄ることがあれば、お伺いしたいなと思います！",1.0,,5,5,5,5,false,false,false,false,false,false,false
+Mar Cafe,google,ChZDSUhNMG9nS0VJQ0FnSURiN2YySE1nEAE,s. t.,2,a year ago,"ランチにお伺いしました
+8回から眺める景色は良く若いスタッフさんの対応も良かったのですがぬるいアイスティーに味がかなり薄いパスタなど期待していた分少し残念でした
+もし2回目行くことがあればカレーを注文したいと思います",-0.5,,2,2,2,2,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSUR1a1kzNnR3RRAB,Kitysaty,4,3 years ago,"京都　清水五条
+マールカフェ
+@marcafe0213 …",0.5,,4,4,4,4,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSUN4OEwzZS1BRRAB,アンナカアンズ,4,2 years ago,"雰囲気のいいカフェです
+ランチを食べに行きました
+価格はちょい高かな思いましたが …",0.5,,4,4,4,4,false,false,false,false,false,false,false
+Mar Cafe,google,ChdDSUhNMG9nS0VJQ0FnSUM5cmVIUG93RRAB,yo ko,5,a year ago,"日替わりパスタ、おいしかったです！
+景色も綺麗です。
+美人で気さくな店員さんがいてて、
+内装もとてもおしゃれなお店でした！",1.0,,5,5,5,5,false,false,false,false,false,false,false
