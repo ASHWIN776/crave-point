@@ -1,0 +1,36 @@
+name,name_english,category,price,description,is_vegetarian,is_vegan,is_gluten_free,is_dairy_free,spice_level,ingredients,allergens,portion_size
+生ビール (Draft Beer),Draft Beer,drink,650,,True,True,False,False,0,,,medium
+アルモーサ (白) スペイン,Almoosa (White) Spain,drink,770,Spanish white wine - Glass/Carafe/Bottle available,True,True,False,False,0,,,small
+P&G (白) フランス,P&G (White) France,drink,770,French white wine - Glass/Carafe/Bottle available,True,True,False,False,0,,,small
+デルスッド (赤) スペイン,Delsud (Red) Spain,drink,600,Spanish red wine - Glass/Carafe/Bottle available,True,True,False,False,0,,,small
+センデーロ (赤) チリ,Sendero (Red) Chile,drink,770,Chilean red wine - Glass/Carafe/Bottle available,True,True,False,False,0,,,small
+スパークリングワイン カヴァ,Sparkling Wine Cava,drink,4500,Bottle only,True,True,False,False,0,,,large
+ホットワイン,Hot Wine,drink,650,Mulled wine,True,True,False,False,0,,,small
+ウーロン茶,Oolong Tea,drink,300,,True,True,False,False,0,,,medium
+トニックウォーター,Tonic Water,drink,450,,True,True,False,False,0,,,medium
+炭酸水,Sparkling Water,drink,450,,True,True,False,False,0,,,medium
+コーラ,Cola,drink,450,,True,True,False,False,0,,,medium
+ジンジャーエール,Ginger Ale,drink,450,,True,True,False,False,0,,,medium
+100%オレンジジュース,100% Orange Juice,drink,500,,True,True,False,False,0,,,medium
+100%グレープフルーツジュース,100% Grapefruit Juice,drink,500,,True,True,False,False,0,,,medium
+100%パインジュース,100% Pineapple Juice,drink,500,,True,True,False,False,0,,,medium
+ヤクルトジュース,Yakult Juice,drink,350,,True,False,False,False,0,,,small
+マンゴージュース,Mango Juice,drink,550,,True,True,False,False,0,,,medium
+ピンクグアバジュース,Pink Guava Juice,drink,550,,True,True,False,False,0,,,medium
+ハンバーガー,Hamburger,entree,2090,"Dinner plate with choice of side dish, drink, and main",False,False,False,False,0,"hamburger patty,bun,lettuce,tomato",,large
+日替わりパスタ,Daily Pasta,entree,1870,Dinner plate with pasta of the day,False,False,False,False,0,,,large
+日替わりカレー,Daily Curry,entree,1980,Dinner plate with curry of the day,False,False,False,False,2,,,large
+ハンバープレート,Hamburger Plate,entree,1450,"Lunch plate with hamburger steak, salad, and soup",False,False,False,False,0,,,medium
+週替わりパスタ,Weekly Pasta,entree,1150,Lunch plate with weekly pasta selection,False,False,False,False,0,,,medium
+週替わりカレーセット,Weekly Curry Set,entree,1150,Lunch plate with weekly curry selection,False,False,False,False,2,,,medium
+モッツァレラとバジルのサラダ,Salad with Mozzarella and Basil,appetizer,450,Fresh mozzarella with basil,True,False,False,False,0,"mozzarella,basil,tomato,olive oil",,small
+シーザーサラダ ベイクドチキン ハーブブレッドクラム,Caesar Salad with Baked Chicken and Herb Bread Crumbs,appetizer,750,Classic Caesar salad with baked chicken,False,False,False,False,0,"chicken,lettuce,parmesan,croutons,caesar dressing",,medium
+生ハム、トマト、チーズのサラダ,"Salad with Dry-cured Ham, Tomato and Cheese",appetizer,680,Italian-style salad with prosciutto,False,False,False,False,0,"prosciutto,tomato,cheese,arugula",,small
+グリルチキン わさびマヨソース,Grilled Chicken with Wasabi Mayo Sauce,entree,850,Grilled chicken with Japanese-style wasabi mayonnaise,False,False,False,False,1,"chicken,wasabi,mayonnaise",,medium
+ローストビーフ おろしポン酢,Roast Beef with Grated Ponzu Sauce,entree,1200,Tender roast beef with citrus ponzu sauce,False,False,False,False,0,"beef,ponzu sauce,grated radish",,medium
+トマトとアンチョビのグラタン,Tomato and Anchovy Gratin,entree,780,Baked tomato gratin with anchovies,False,False,False,False,0,"tomato,anchovy,cheese,cream","fish,dairy",medium
+ホタテ、レモン、マスカルポーネ ハーブバター,"Scallop, Lemon and Mascarpone Herb Butter",entree,980,Pan-seared scallops with herb butter,False,False,False,False,0,"scallop,lemon,mascarpone,herbs,butter","shellfish,dairy",medium
+15穀米/パン,15-grain Rice/Bread,appetizer,200,Choice of multigrain rice or bread,True,False,False,False,0,,,small
+ホームメイドパン,Homemade Bread,appetizer,450,Freshly baked bread,True,False,False,False,0,,,medium
+サングリア (赤/白),Sangria (Red/White),drink,680,Spanish fruit wine punch,True,True,False,False,0,,,medium
+ホームメイドバナナジュース,Homemade Banana Juice,drink,500,Fresh banana smoothie,True,True,False,False,0,"banana,milk",,medium

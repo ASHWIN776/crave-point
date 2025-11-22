@@ -1,0 +1,211 @@
+-- Core restaurant information
+CREATE TABLE restaurants (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    name VARCHAR(255) NOT NULL,
+    address TEXT NOT NULL,
+    latitude DECIMAL(10, 8) NOT NULL,
+    longitude DECIMAL(11, 8) NOT NULL,
+    phone VARCHAR(20),
+    website TEXT,
+    google_maps_url TEXT,
+    
+    -- Filterable attributes (extracted from data)
+    price_level INTEGER CHECK (price_level BETWEEN 1 AND 4), -- $ to $$$$
+    cuisine_types TEXT[], -- Array: ['Italian', 'Pizza', 'Casual']
+    dietary_options TEXT[], -- ['vegetarian', 'vegan', 'gluten-free', 'keto']
+    meal_types TEXT[], -- ['breakfast', 'lunch', 'dinner', 'brunch']
+    
+    -- Practical constraints
+    accepts_reservations BOOLEAN DEFAULT false,
+    takes_large_groups BOOLEAN DEFAULT false,
+    max_party_size INTEGER,
+    average_wait_time INTEGER, -- minutes
+    has_parking BOOLEAN DEFAULT false,
+    has_wifi BOOLEAN DEFAULT false,
+    noise_level VARCHAR(20), -- 'quiet', 'moderate', 'loud'
+    good_for_working BOOLEAN DEFAULT false,
+    
+    -- Business hours (simplified for MVP)
+    opens_at TIME,
+    closes_at TIME,
+    open_days INTEGER[], -- [1,2,3,4,5] for Mon-Fri
+    
+    -- Ratings & popularity
+    average_rating DECIMAL(3,2),
+    total_reviews INTEGER DEFAULT 0,
+    price_range_low INTEGER, -- in cents
+    price_range_high INTEGER,
+    
+    -- Semantic search embedding (all data combined)
+    embedding vector(1536), -- OpenAI ada-002 dimension
+    
+    -- Metadata
+    created_at TIMESTAMP DEFAULT NOW(),
+    updated_at TIMESTAMP DEFAULT NOW(),
+    last_scraped_at TIMESTAMP
+);
+
+-- Indexes for filtering
+CREATE INDEX idx_restaurants_location ON restaurants USING gist(
+    ll_to_earth(latitude, longitude)
+);
+CREATE INDEX idx_restaurants_cuisine ON restaurants USING gin(cuisine_types);
+CREATE INDEX idx_restaurants_dietary ON restaurants USING gin(dietary_options);
+CREATE INDEX idx_restaurants_price ON restaurants(price_level);
+CREATE INDEX idx_restaurants_rating ON restaurants(average_rating);
+
+-- Vector similarity search index
+CREATE INDEX idx_restaurants_embedding ON restaurants 
+USING ivfflat (embedding vector_cosine_ops)
+WITH (lists = 100);
+
+
+-- Menu items (normalized but simple)
+CREATE TABLE menu_items (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    restaurant_id UUID REFERENCES restaurants(id) ON DELETE CASCADE,
+    
+    name VARCHAR(255) NOT NULL,
+    description TEXT,
+    category VARCHAR(100), -- 'appetizer', 'entree', 'dessert', 'drink'
+    price INTEGER, -- in cents
+    
+    -- Extracted attributes
+    is_vegetarian BOOLEAN DEFAULT false,
+    is_vegan BOOLEAN DEFAULT false,
+    is_gluten_free BOOLEAN DEFAULT false,
+    is_dairy_free BOOLEAN DEFAULT false,
+    spice_level INTEGER CHECK (spice_level BETWEEN 0 AND 5),
+    ingredients TEXT[], -- ['chicken', 'garlic', 'olive oil']
+    allergens TEXT[], -- ['nuts', 'shellfish', 'dairy']
+    
+    -- Portion info
+    portion_size VARCHAR(50), -- 'small', 'medium', 'large', 'shareable'
+    calories INTEGER,
+    
+    -- Semantic embedding for individual items
+    embedding vector(1536),
+    
+    created_at TIMESTAMP DEFAULT NOW()
+);
+
+CREATE INDEX idx_menu_restaurant ON menu_items(restaurant_id);
+CREATE INDEX idx_menu_dietary ON menu_items(is_vegetarian, is_vegan, is_gluten_free);
+CREATE INDEX idx_menu_embedding ON menu_items 
+USING ivfflat (embedding vector_cosine_ops);
+
+
+-- Reviews (processed and structured)
+CREATE TABLE reviews (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    restaurant_id UUID REFERENCES restaurants(id) ON DELETE CASCADE,
+    
+    -- Source
+    source VARCHAR(50), -- 'google', 'yelp', 'tripadvisor'
+    external_id VARCHAR(255),
+    author_name VARCHAR(255),
+    
+    -- Content
+    rating INTEGER CHECK (rating BETWEEN 1 AND 5),
+    review_text TEXT,
+    review_date DATE,
+    
+    -- Extracted insights (from LLM processing)
+    sentiment_score DECIMAL(3,2), -- -1 to 1
+    mentioned_topics TEXT[], -- ['service', 'ambiance', 'portions', 'wait_time']
+    food_quality_score INTEGER, -- 1-5
+    service_quality_score INTEGER,
+    ambiance_score INTEGER,
+    value_score INTEGER,
+    
+    -- Specific mentions
+    mentions_noise BOOLEAN,
+    mentions_parking BOOLEAN,
+    mentions_wait_time BOOLEAN,
+    mentions_wifi BOOLEAN,
+    mentions_date_night BOOLEAN,
+    mentions_family_friendly BOOLEAN,
+    mentions_work_friendly BOOLEAN,
+    
+    -- Semantic embedding
+    embedding vector(1536),
+    
+    created_at TIMESTAMP DEFAULT NOW()
+);
+
+CREATE INDEX idx_reviews_restaurant ON reviews(restaurant_id);
+CREATE INDEX idx_reviews_rating ON reviews(rating);
+CREATE INDEX idx_reviews_date ON reviews(review_date DESC);
+CREATE INDEX idx_reviews_topics ON reviews USING gin(mentioned_topics);
+
+
+-- Image metadata and descriptions
+CREATE TABLE restaurant_images (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    restaurant_id UUID REFERENCES restaurants(id) ON DELETE CASCADE,
+    
+    image_url TEXT NOT NULL,
+    image_type VARCHAR(50), -- 'food', 'interior', 'exterior', 'menu'
+    
+    -- AI-generated descriptions
+    caption TEXT, -- "Spacious dining room with warm lighting and wooden tables"
+    detected_features TEXT[], -- ['outdoor_seating', 'bar_area', 'booth_seating']
+    
+    -- Visual attributes
+    ambiance_tags TEXT[], -- ['modern', 'rustic', 'romantic', 'casual']
+    detected_dishes TEXT[], -- For food photos
+    appears_crowded BOOLEAN,
+    lighting_type VARCHAR(50), -- 'bright', 'dim', 'natural'
+    
+    embedding vector(1536), -- Embedding of image description
+    
+    created_at TIMESTAMP DEFAULT NOW()
+);
+
+CREATE INDEX idx_images_restaurant ON restaurant_images(restaurant_id);
+CREATE INDEX idx_images_type ON restaurant_images(image_type);
+
+
+-- Aggregated search-optimized view (denormalized for speed)
+CREATE MATERIALIZED VIEW restaurant_search_data AS
+SELECT 
+    r.id,
+    r.name,
+    r.address,
+    r.latitude,
+    r.longitude,
+    r.google_maps_url,
+    r.price_level,
+    r.cuisine_types,
+    r.dietary_options,
+    r.average_rating,
+    r.noise_level,
+    r.has_wifi,
+    r.good_for_working,
+    r.embedding as restaurant_embedding,
+    
+    -- Aggregated menu insights
+    COUNT(DISTINCT mi.id) as total_menu_items,
+    COUNT(DISTINCT mi.id) FILTER (WHERE mi.is_vegetarian) as vegetarian_items,
+    COUNT(DISTINCT mi.id) FILTER (WHERE mi.is_vegan) as vegan_items,
+    COUNT(DISTINCT mi.id) FILTER (WHERE mi.is_gluten_free) as gluten_free_items,
+    
+    -- Aggregated review insights
+    AVG(rev.sentiment_score) as avg_sentiment,
+    COUNT(rev.id) FILTER (WHERE rev.mentions_work_friendly) as work_friendly_mentions,
+    COUNT(rev.id) FILTER (WHERE rev.mentions_date_night) as date_night_mentions,
+    
+    -- Combined text for full-text search (optional backup)
+    r.name || ' ' || 
+    COALESCE(array_to_string(r.cuisine_types, ' '), '') || ' ' ||
+    COALESCE(array_to_string(r.dietary_options, ' '), '') as search_text
+    
+FROM restaurants r
+LEFT JOIN menu_items mi ON mi.restaurant_id = r.id
+LEFT JOIN reviews rev ON rev.restaurant_id = r.id
+GROUP BY r.id;
+
+CREATE INDEX idx_search_embedding ON restaurant_search_data 
+USING ivfflat (restaurant_embedding vector_cosine_ops);
+CREATE INDEX idx_search_text ON restaurant_search_data 
+USING gin(to_tsvector('english', search_text));
